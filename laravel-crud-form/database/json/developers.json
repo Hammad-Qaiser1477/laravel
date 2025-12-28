@@ -1,0 +1,52 @@
+[
+
+    {
+        "name": "Rauf Khan",
+        "email": "Rauf@gmail.com",
+        "phone": "2345678940",
+        "age": 35,
+        "city": "Lahore"
+    },
+    {
+        "name": "Hira Ahmed",
+        "email": "Hira@gmail.com",
+        "phone": "3456789051",
+        "age": 28,
+        "city": "Islamabad"
+    },
+    {
+        "name": "Shahzad Malik",
+        "email": "Shahzad@gmail.com",
+        "phone": "4567890162",
+        "age": 32,
+        "city": "Multan"
+    },
+    {
+        "name": "Humaira Sheikh",
+        "email": "Humaira@gmail.com",
+        "phone": "5678901273",
+        "age": 26,
+        "city": "Karachi"
+    },
+    {
+        "name": "Mansoor Ali",
+        "email": "Mansoor@gmail.com",
+        "phone": "6789012384",
+        "age": 30,
+        "city": "Lahore"
+    },
+    {
+        "name": "Adeel Khan",
+        "email": "Adeel@gmail.com",
+        "phone": "7890123495",
+        "age": 31,
+        "city": "Peshawar"
+    },
+    {
+        "name": "Sajid Ahmed",
+        "email": "Sajid@gmail.com",
+        "phone": "8901234606",
+        "age": 33,
+        "city": "Rawalpindi"
+    }
+]

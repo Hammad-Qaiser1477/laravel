@@ -1,0 +1,17 @@
+
+.custom-table {
+    width: 80%; /* Set width to 80% */
+    transition: all 0.3s ease; /* Animation for hover effect */
+}
+
+.custom-table tbody tr:hover {
+    background-color: #f2f2f2; /* Light grey background on hover */
+    transform: scale(1.01); /* Slight zoom effect */
+}
+
+/* Media query for responsiveness */
+@media (max-width: 768px) {
+    .custom-table {
+        width: 100%; /* Full width on smaller screens */
+    }
+}

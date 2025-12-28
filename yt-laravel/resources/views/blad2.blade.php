@@ -1,0 +1,1 @@
+@include("header",['name' => 'Blade Template 2'])

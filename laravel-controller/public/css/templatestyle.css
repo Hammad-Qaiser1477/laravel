@@ -1,0 +1,89 @@
+/* Resetting some default styles */
+body, h1, h2, p, ul {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header Styles */
+header {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #333; /* Dark Grey */
+    color: white;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    background-color: #ddd; /* Light Grey */
+    color: black;
+}
+
+/* Main Container Styles */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Content Styles */
+.content {
+    flex: 1;
+    padding: 20px;
+    background-color: #f4f4f4; /* Light Grey */
+    border-right: 2px solid #ddd; /* Border for separation */
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 300px;
+    padding: 20px;
+    background-color: #ccc; /* Medium Grey */
+}
+
+/* Footer Styles */
+footer {
+    background-color: #333; /* Dark Grey */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        border-top: 2px solid #ddd; /* Border for separation on smaller screens */
+    }
+}
